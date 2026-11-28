@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رياضيات بلغة الإشارة</title>
+<style>
+body{font-family:Arial;background:#f0f7ff;margin:0;padding:0;text-align:center}
+header{background:#1a73e8;color:white;padding:25px}
+header h1{margin:0;font-size:26px}
+header p{font-size:18px}
+.box{background:white;margin:15px;padding:20px;border-radius:15px;box-shadow:0 2px 8px #ccc}
+h2{color:#1a73e8}
+.num{font-size:45px;font-weight:bold;color:#d93025}
+a.btn{display:inline-block;background:#34a853;color:white;padding:12px 25px;border-radius:10px;text-decoration:none;font-size:18px;margin:10px}
+footer{padding:20px;color:#555}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🤟 رياضيات بلغة الإشارة</h1>
+<p>للطلاب الصم - الصف السادس والسابع - مدرسة البريمي</p>
+<p>المعلم: خلفان</p>
+</header>
+
+<div class="box">
+<h2>الدرس 1: الكسور - الصف السادس</h2>
+<p class="num">1/2 &nbsp; 1/4 &nbsp; 3/4</p>
+<p>شاهد الفيديو بلغة الإشارة</p>
+<a class="btn" href="https://youtube.com">▶ مشاهدة الفيديو</a>
+</div>
+
+<div class="box">
+<h2>الدرس 2: جمع الكسور</h2>
+<p class="num">3/4 + 1/4 = 1</p>
+<p>ثلاثة أرباع + ربع واحد = واحد كامل</p>
+<a class="btn" href="https://youtube.com">▶ مشاهدة الفيديو</a>
+</div>
+
+<div class="box">
+<h2>الدرس 3: النسبة - الصف السابع</h2>
+<p class="num">10 : 15 = 2 : 3</p>
+<p>نبسط النسبة بالقسمة على 5</p>
+<a class="btn" href="https://youtube.com">▶ مشاهدة الفيديو</a>
+</div>
+
+<footer>
+<p>صمم بكل حب لطلبتنا الصم ❤️</p>
+</footer>
+
+</body>
+</html>
+
